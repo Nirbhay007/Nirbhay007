@@ -36,10 +36,6 @@ I build systems the way I like explanations:
 clear, simple, and impossible to misunderstand.
 👨‍💻 Full-Stack Developer
 
-🧠 Obsessed with system design, edge cases & scalability
-
-🔭 Currently leveling up backend architecture skills
-
 👯 Open to open source & serious side projects
 
 ⚡ Fun fact: I can’t move on from a problem until I understand why it works
