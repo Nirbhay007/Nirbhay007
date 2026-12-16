@@ -43,7 +43,7 @@ const nirbhay = {
 
 <table>
   <tr>
-    <td width="190"><b>💻 Languages</b></td>
+    <td width="170"><b>💻 Languages</b></td>
     <td><img alt="Java, JavaScript, TypeScript, Python" src="https://skillicons.dev/icons?i=java,js,ts,python&theme=dark"/></td>
   </tr>
   <tr>
@@ -72,7 +72,7 @@ The shape of system I reach for by default: stateless services, a cache in front
 
 ```mermaid
 %%{init: {"theme": "base", "themeVariables": {"primaryColor": "#0F2236", "primaryTextColor": "#E6F1FF", "primaryBorderColor": "#36BCF7", "lineColor": "#36BCF7", "secondaryColor": "#13293F", "tertiaryColor": "#0B1220", "clusterBkg": "#0B1220", "clusterBorder": "#1F3350", "edgeLabelBackground": "#0B1220", "fontFamily": "ui-monospace, SFMono-Regular, Menlo, monospace"}}}%%
-flowchart LR
+flowchart TB
     user(["👤 Client"]) -->|HTTPS| edge["☁️ Cloudflare<br/>CDN · WAF · DNS"]
     edge --> web["⚛️ Next.js / React<br/>SSR + UI"]
     web -->|REST| api["🍃 Spring Boot · Node/Express<br/>stateless services"]
@@ -136,15 +136,7 @@ flowchart LR
 
 <br/><br/>
 
-<img alt="Contribution activity graph" width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Nirbhay007&custom_title=Contribution%20Telemetry&bg_color=0B1220&color=9FB3C8&line=36BCF7&point=FFFFFF&area=true&area_color=36BCF7&title_color=36BCF7&hide_border=false&border_color=1F3350"/>
-
-<br/><br/>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Nirbhay007/Nirbhay007/output/github-contribution-grid-snake-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Nirbhay007/Nirbhay007/output/github-contribution-grid-snake.svg">
-  <img alt="Contribution snake eating my commit graph" src="https://raw.githubusercontent.com/Nirbhay007/Nirbhay007/output/github-contribution-grid-snake-dark.svg" width="100%"/>
-</picture>
+<img alt="Contribution snake eating my commit graph" src="https://raw.githubusercontent.com/Nirbhay007/Nirbhay007/output/github-contribution-grid-snake-dark.svg" width="100%"/>
 
 </div>
 
